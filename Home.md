@@ -1,6 +1,6 @@
 Welcome to the todo-list wiki!
 ---
-팀원 소개
+### 팀원 소개
 
 iOS
 
